@@ -1,0 +1,127 @@
+.order-management {
+    background: #fff;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.order-management .page-header {
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.order-management .page-header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #333;
+    font-weight: 600;
+}
+
+.order-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 16px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.order-status-pending {
+    background: #fff7e6;
+    color: #fa8c16;
+    border: 1px solid #ffd591;
+}
+
+.order-status-processing {
+    background: #e6f7ff;
+    color: #1890ff;
+    border: 1px solid #91d5ff;
+}
+
+.order-status-shipped {
+    background: #f6ffed;
+    color: #52c41a;
+    border: 1px solid #b7eb8f;
+}
+
+.order-status-delivered {
+    background: #f6ffed;
+    color: #52c41a;
+    border: 1px solid #b7eb8f;
+}
+
+.order-status-cancelled {
+    background: #fff1f0;
+    color: #cf1322;
+    border: 1px solid #ffa39e;
+}
+
+.order-customer {
+    display: flex;
+    flex-direction: column;
+}
+
+.customer-name {
+    font-weight: 500;
+    color: #333;
+}
+
+.customer-email {
+    font-size: 12px;
+    color: #999;
+}
+
+.order-amount {
+    font-weight: 600;
+    color: #333;
+}
+
+.order-date {
+    color: #666;
+    font-size: 13px;
+}
+
+.order-details-modal .ant-descriptions-item-label {
+    font-weight: 500;
+    width: 150px;
+}
+
+.order-details-modal .ant-descriptions-item-content {
+    font-weight: 400;
+}
+
+.order-items-table {
+    margin-top: 20px;
+}
+
+.order-items-table .ant-table-thead > tr > th {
+    background: #fafafa;
+    font-weight: 600;
+}
+
+.order-total {
+    text-align: right;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 2px solid #f0f0f0;
+}
+
+.order-total-label {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-right: 16px;
+}
+
+.order-total-amount {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1890ff;
+}
+
+.order-actions {
+    display: flex;
+    gap: 8px;
+}
